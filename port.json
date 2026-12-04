@@ -1,0 +1,45 @@
+{
+  "attr": {
+    "arch": [
+      "aarch64"
+    ],
+    "availability": "free",
+    "desc": "Descent II (1996, Parallax). DXX-Rebirth source port, software renderer build for dArkOS. Shareware/demo files included; add the full game files to play the full version.",
+    "desc_md": null,
+    "exp": false,
+    "genres": [
+      "fps"
+    ],
+    "image": {
+      "covers": [
+        "cover.png"
+      ],
+      "screenshot": "screenshot.png",
+      "thumbnail": null,
+      "video": null
+    },
+    "inst": "Ready to play with the included shareware/demo files. Software renderer build for dArkOS. To play the full game, purchase on Steam/GOG and add the game files to ports/descent2/data/.",
+    "inst_md": null,
+    "min_glibc": "2.38",
+    "porter": [
+      "Volkan",
+      "Jeod",
+      "Cebion",
+      "Tekkenfede",
+      "krishenriksen"
+    ],
+    "reqs": [
+      "analog_1|analog_2"
+    ],
+    "rtr": true,
+    "runtime": [],
+    "title": "Descent II"
+  },
+  "items": [
+    "Descent II.sh",
+    "descent2"
+  ],
+  "items_opt": [],
+  "name": "descent2.zip",
+  "version": 4
+}

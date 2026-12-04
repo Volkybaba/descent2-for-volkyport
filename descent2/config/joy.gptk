@@ -1,0 +1,53 @@
+# Descent 2 (D2X-Rebirth) - Volky gamepad v4
+# Sol cubuk: pitch/turn (ok tuslari) | Sag cubuk: slide | D-pad: ileri/geri + slide
+# A: birincil ates (Ctrl) | B: ikincil ates (Space)
+# X: birincil silah degistir | Y: ikincil silah degistir
+# L1/R1: bank | L2: geri (S) | R2: hizlan (W) | L3: afterburner (Shift) | R3: flare (F)
+# Select+A: harita (Tab) | Select+B: bomba | Select+X: far (H) | Select+Y: arka gorunus
+# Select+Start: oyundan cik
+# DXX-Rebirth varsayilan tuslar (kaynak: similar/main/kconfig.cpp DefaultKeySettings):
+# hizlan=W, geri=S, slide sol=A/PAD1, slide sag=D/PAD3, slide yukari=C/PADMINUS, slide asagi=X/PADPLUS
+# D2'de afterburner=LSHIFT, far=H - RetroPie/Saitek tablosu eski DOS oyununa ait, DXX icin YANLIS
+
+back = esc
+start = enter
+
+up = w
+up = repeat
+down = s
+down = repeat
+left = numpad1
+left = repeat
+right = numpad3
+right = repeat
+
+a = ctrl
+b = space
+x = ,
+y = .
+l1 = q
+l2 = s
+r1 = e
+r2 = w
+l3 = shift
+r3 = f
+
+a_hk = tab
+b_hk = b
+x_hk = h
+y_hk = r
+l1_hk = ""
+l2_hk = ""
+r1_hk = ""
+r2_hk = ""
+
+left_analog_up = up
+left_analog_down = down
+left_analog_left = left
+left_analog_right = right
+right_analog_up = numpad-
+right_analog_down = numpad+
+right_analog_left = numpad1
+right_analog_right = numpad3
+
+deadzone = 8000
