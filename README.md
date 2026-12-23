@@ -2,6 +2,8 @@
 
 # Descent II
 
+![Screenshot](screenshot.png)
+
 ## TR
 
 Descent II (1996, Parallax) — DXX-Rebirth kaynak portu, dArkOS icin software renderer derlemesi. Shareware/demo dosyalari pakete DAHILDIR, oyun acilir acilmaz oynanir. Tam surum icin Steam/GOG'dan aldiginiz oyun dosyalarini ports/descent2/data/ klasorune ekleyin.
